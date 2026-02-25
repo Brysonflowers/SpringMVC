@@ -1,0 +1,17 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+/src/main/resources/*.p12
+/src/main/resources/*.jks
+/src/main/resources/*.jceks
+/src/main/resources/*.pkcs12
+/src/main/resources/*.pfx
+.mvn/
+mvnw
+mvnw.cmd
+.DS_Store
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
